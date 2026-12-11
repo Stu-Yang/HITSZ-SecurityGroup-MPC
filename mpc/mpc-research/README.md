@@ -16,6 +16,7 @@
     + [function-secret-sharing](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/function-secret-sharing)：介绍函数秘密共享，以及基于函数秘密共享实现安全两方计算协议。
     + [homomorphic-secret-sharing](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/homomorphic-secret-sharing)：介绍同态秘密共享，以及基于同态秘密共享的安全计算协议
     + [vole and pcg](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/vole-and-pcg)：介绍向量不经意线性函数计算和伪随机性相关生成器
+    + [QA-SD-based PCG](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/qasd-pcg)：介绍基于QA-SD假设的伪随机性相关生成器构造
     + [Shamir SS and Packed Shamir SS](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/shamir-ss-and-packed-shamir-ss)：介绍Shamir秘密共享和打包Shamir秘密共享
   + [GC-based-MPC](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/gc-based-mpc)：介绍基于混淆电路的安全多方计算协议
     + [Covert MPC](https://github.com/Stu-Yang/HITSZ-SecurityGroup-MPC/tree/main/mpc/mpc-research/covert-mpc)：介绍隐蔽安全多方计算协议
