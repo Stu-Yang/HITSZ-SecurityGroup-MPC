@@ -146,3 +146,9 @@
 + ***[Duc24]Multiparty Computation from the Hardness of Coding Theory***：Clément Ducros的博士论文，论文链接在[thesis pdf](https://clement-ducros.github.io/_pages/thesisDucros.pdf)
 + ***[Bui25]Efficient Secure Computation from Correlated Pseudorandomness***：Dung Bui的博士论文，论文链接在[Dung Bui's thesis PDF](https://dungbui15.github.io/files/thesis.pdf)
 + ***[Sch25]New Tools for On-the-Fly Secure Computation***：Sacha Servan-Schreiber的博士论文，论文链接在[thesis pdf](https://sachaservanschreiber.com/papers/thesis.pdf)
+
+
+### 1.4 其他相关论文
++ [Block-Accumulate Codes: Accelerated Linear Codes for PCGs and ZK](https://eprint.iacr.org/2025/1828?utm_source=chatgpt.com)
++ [Fully Distributed Multi-Point Functions for PCGs and Beyond](https://eprint.iacr.org/2025/2294)
++ [Instantiating the Hash-then-evaluate paradigm: Strengthening PRFs, PCFs, and OPRFs](https://doi.org/10.1007/s12095-025-00825-3)
