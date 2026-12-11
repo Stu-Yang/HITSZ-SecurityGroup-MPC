@@ -76,6 +76,11 @@
 + ***[WWW26]On the NP-Completeness of Worst-Case (2,1)-Quasi-Cyclic Syndrome Decoding***
   + 证明二元域上worst-case (2,1)-QCSD在低权重区间（$w<\sqrt{n}$）的NP-completeness，并扩展到prime block lengths及固定(a,b)-QCSD。QCSD是QA-SD的结构特例，但该worst-case结果不直接推出PCG所需的average-case decisional QA-SD假设。
   + 目前为预印本，论文链接见[eprint](https://eprint.iacr.org/2026/3059)
++ ***[JCGB26]MatNova: Asymptotically Efficient Matrix Triple PCGs with GPU Acceleration***
+  + 提出PCG for matrix triples，基于QA-DSSD变体
+  + 目前为预印本，论文链接见[eprint](https://eprint.iacr.org/2026/3233)
+
+
 
 
 ### 1.2 密码分析文章
